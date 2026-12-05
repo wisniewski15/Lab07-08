@@ -9,7 +9,7 @@ on:
       - main
 env:
   DOTNET_VERSION: 10.0.x
-  PROJECT_PATH: ./src/ProjectThatDoesNotExist/Project.csproj
+  PROJECT_PATH: ./Labs.csproj
 jobs:
   build:
     runs-on: ubuntu-latest
